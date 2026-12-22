@@ -1219,11 +1219,12 @@ figcaption {
 }
 
 .navbar {
-  background-color: var(--color-sage) !important;
+  background-color: var(--color-sage) !important; /*--- navbar background color */
 }
 
 .navbar-collapse {
-  background-color: var(--color-sage-soft);
+  background-color: var(--color-sage-soft); /*--- navbar collapse background color, colour dehind drop down buttons */
+  border-radius: 20px;
 }
 
 .dropdown-menu {
