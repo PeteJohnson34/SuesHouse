@@ -240,30 +240,30 @@
   }
 }
 .video-card {
-    max-width: 700px;
-    width: 100%;
+  max-width: 700px;
+  width: 100%;
 }
 
 .video-card .card {
-    border-radius: 15px;
-    border: none;
+  border-radius: 15px;
+  border: none;
 }
 
 .video-card .card-body {
-    padding: 25px;
+  padding: 25px;
 }
 
 .video-card .card-title {
-    color: #557a68;
-    margin-bottom: 10px;
+  color: #557a68;
+  margin-bottom: 10px;
 }
 
 .video-card .card-text {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 .short-video-card {
-    width: 100%;
-    max-width: 400px;
-    aspect-ratio: 16 / 9;
-    margin: 0 auto;
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 16 / 9;
+  margin: 0 auto;
 }

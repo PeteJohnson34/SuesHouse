@@ -1,98 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Sue's House – Donate</title>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sue's House – Donate</title>
+    <!-- Bootstrap + Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    >
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    >
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    ></script>
 
-  <!-- Bootstrap + Icons -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- External JS -->
+    <script defer src="js/navbar.js"></script>
 
-  <!-- External JS -->
-  <script defer src="js/navbar.js"></script>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/master.css" >
+    <link rel="stylesheet" href="css/donate.css" >
+  </head>
 
-  <!-- External CSS -->
-  <link rel="stylesheet" href="css/master.css">
-  <link rel="stylesheet" href="css/donate.css">
-</head>
+  <body class="donations-page">
+    <!-- Navigation bar -->
+    <div id="nav-placeholder"></div>
 
-<body class="donations-page">
-
-  <!-- Navigation bar -->
-  <div id="nav-placeholder"></div>
-
-  <!-- Hero -->
-  <div class="container">
-    <header class="donation-hero">
-      <div class="donation-container">
-        <h1>Support Sue’s House</h1>
-        <p class="donation-intro">
-          As a Registered Charity (No. 299782), we rely entirely on donations, supporters and sponsors.
-          Your contribution helps us continue providing free support to people affected by cancer.
-        </p>
-      </div>
-    </header>
-  </div>
-
-  <!-- Main Content -->
-  <main class="donation-container donation-content">
-
-    <div class="donation-grid">
-
-      <!-- Card 1 -->
-      <section class="donation-card">
-        <i class="bi bi-credit-card donation-icon" aria-hidden="true"></i>
-        <h2 class="donation-card-title">Donate Online</h2>
-        <p class="donation-description">Make a secure online donation via SumUp.</p>
-        <a href="https://pay.sumup.com/b2c/QVL4DW3Z" target="_blank" rel="noopener noreferrer" class="donation-action">
-          Donate Online
-        </a>
-      </section>
-
-      <!-- Card 2 -->
-      <section class="donation-card">
-        <i class="bi bi-qr-code donation-icon" aria-hidden="true"></i>
-        <h2 class="donation-card-title">Scan the QR Code</h2>
-        <p class="donation-description">Use your phone to donate quickly and securely.</p>
-        <img src="images/donationqr.jpg" alt="QR code for donating via SumUp" class="donation-qr">
-      </section>
-
-      <!-- Card 3 -->
-      <section class="donation-card">
-        <i class="bi bi-bank donation-icon" aria-hidden="true"></i>
-        <h2 class="donation-card-title">Bank Transfer</h2>
-        <dl class="donation-bank-details">
-          <dt>Bank:</dt>
-          <dd>NatWest</dd>
-
-          <dt>Account name:</dt>
-          <dd>Sue's House: Ilford Cancer and Holistic Health Centre</dd>
-
-          <dt>Sort code:</dt>
-          <dd>60-50-09</dd>
-
-          <dt>Account number:</dt>
-          <dd>19862806</dd>
-        </dl>
-      </section>
-
+    <!-- Hero -->
+    <div class="container">
+      <header class="donation-hero">
+        <div class="donation-container">
+          <h1>Support Sue’s House</h1>
+          <p class="donation-intro">
+            As a Registered Charity (No. 299782), we rely entirely on donations,
+            supporters and sponsors. Your contribution helps us continue
+            providing free support to people affected by cancer.
+          </p>
+        </div>
+      </header>
     </div>
 
-  </main>
+    <!-- Main Content -->
+    <main class="donation-container donation-content">
+      <div class="donation-grid">
+        <!-- Card 1 -->
+        <section class="donation-card">
+          <i class="bi bi-credit-card donation-icon" aria-hidden="true"></i>
+          <h2 class="donation-card-title">Donate Online</h2>
+          <p class="donation-description">
+            Make a secure online donation via SumUp.
+          </p>
+          <a
+            href="https://pay.sumup.com/b2c/QVL4DW3Z"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="donation-action"
+          >
+            Donate Online
+          </a>
+        </section>
 
-  <!-- Footer -->
-  <div id="footer-placeholder"></div>
-  <script>
-    fetch("footer.html")
-      .then(response => response.text())
-      .then(data => {
-        document.getElementById("footer-placeholder").innerHTML = data;
-      });
-  </script>
+        <!-- Card 2 -->
+        <section class="donation-card">
+          <i class="bi bi-qr-code donation-icon" aria-hidden="true"></i>
+          <h2 class="donation-card-title">Scan the QR Code</h2>
+          <p class="donation-description">
+            Use your phone to donate quickly and securely.
+          </p>
+          <img
+            src="images/donationqr.jpg"
+            alt="QR code for donating via SumUp"
+            class="donation-qr"
+          >
+        </section>
 
-</body>
+        <!-- Card 3 -->
+        <section class="donation-card">
+          <i class="bi bi-bank donation-icon" aria-hidden="true"></i>
+          <h2 class="donation-card-title">Bank Transfer</h2>
+          <dl class="donation-bank-details">
+            <dt>Bank:</dt>
+            <dd>NatWest</dd>
 
+            <dt>Account name:</dt>
+            <dd>Sue's House: Ilford Cancer and Holistic Health Centre</dd>
+
+            <dt>Sort code:</dt>
+            <dd>60-50-09</dd>
+
+            <dt>Account number:</dt>
+            <dd>19862806</dd>
+          </dl>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+    <script>
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        });
+    </script>
+  </body>
 </html>

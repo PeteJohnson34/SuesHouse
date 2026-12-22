@@ -3,7 +3,11 @@
   grid-template-columns: 1.35fr 0.95fr;
   gap: 2rem;
   align-items: center;
-  background: linear-gradient(135deg, rgba(217, 234, 211, 0.7), rgba(255, 255, 255, 0.9));
+  background: linear-gradient(
+    135deg,
+    rgba(217, 234, 211, 0.7),
+    rgba(255, 255, 255, 0.9)
+  );
   border: 1px solid rgba(85, 122, 104, 0.15);
   border-radius: 28px;
   padding: clamp(1.5rem, 3vw, 3rem);

@@ -1,163 +1,204 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <meta
+      name="description"
+      content="Contact Sue's House, Ilford Cancer and Holistic Help Centre. Find our address, telephone number and directions."
+    >
+    <title>Contact Us - Sue's House</title>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description"
-    content="Contact Sue's House, Ilford Cancer and Holistic Help Centre. Find our address, telephone number and directions.">
-  <title>Contact Us - Sue's House</title>
+    <!-- Bootstrap + Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    >
 
-  <!-- Bootstrap + Icons -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    ></script>
 
-  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- External JS -->
+    <script defer src="js/navbar.js"></script>
 
-  <!-- External JS -->
-  <script defer src="js/navbar.js"></script>
+    <!-- Site CSS -->
+    <link rel="stylesheet" href="css/master.css" >
+    <link rel="stylesheet" href="css/contact.css" >
+  </head>
 
-  <!-- Site CSS -->
-  <link rel="stylesheet" href="css/master.css">
-  <link rel="stylesheet" href="css/contact.css">
-</head>
-
-<body>
-
-  <!-- Navigation bar -->
-  <div id="nav-placeholder"></div>
-  <main class="contact-page">
-
-    <section class="contact-hero" aria-labelledby="contact-heading">
-      <div class="container">
-        <div class="contact-hero-inner">
-          <p class="contact-eyebrow">Get in touch</p>
-          <h1 id="contact-heading">We are here to help</h1>
-          <p class="lead">Contact Sue's House, Ilford Cancer and Holistic Help Centre</p>
-          <p class="hero-intro">We provide a welcoming and supportive space for people affected by cancer, including
-            patients, people who have completed treatment, and their families and friends.</p>
-          <div class="contact-hero-actions">
-            <a href="https://forms.gle/Lnqs69XAdQSZkQZw5" class="btn contact-button">
-              <i class="bi bi-chat-heart me-2" aria-hidden="true"></i>Contact Sue's House
-            </a>
-            <a href="tel:02085970024" class="btn contact-phone-button">
-              <i class="bi bi-telephone me-2" aria-hidden="true"></i>Call 020 8597 0024
-            </a>
+  <body>
+    <!-- Navigation bar -->
+    <div id="nav-placeholder"></div>
+    <main class="contact-page">
+      <section class="contact-hero" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="contact-hero-inner">
+            <p class="contact-eyebrow">Get in touch</p>
+            <h1 id="contact-heading">We are here to help</h1>
+            <p class="lead">
+              Contact Sue's House, Ilford Cancer and Holistic Help Centre
+            </p>
+            <p class="hero-intro">
+              We provide a welcoming and supportive space for people affected by
+              cancer, including patients, people who have completed treatment,
+              and their families and friends.
+            </p>
+            <div class="contact-hero-actions">
+              <a
+                href="https://forms.gle/Lnqs69XAdQSZkQZw5"
+                class="btn contact-button"
+              >
+                <i class="bi bi-chat-heart me-2" aria-hidden="true"></i>Contact
+                Sue's House
+              </a>
+              <a href="tel:02085970024" class="btn contact-phone-button">
+                <i class="bi bi-telephone me-2" aria-hidden="true"></i>Call
+                020&nbsp;8597&nbsp;0024
+              </a>
+            </div>
           </div>
         </div>
-      </div>
+      </section>
 
-    </section>
-
-<section class="contact-content">
-  <div class="container">
-    <div class="row g-4 g-lg-5 align-items-stretch">
-
-      
-      <!-- Contact details -->
-      <div class="col-lg-5">
-        <article class="contact-card contact-details">
-          <div class="card-icon" aria-hidden="true"><i class="bi bi-house-heart"></i></div>
-          <p class="contact-card-eyebrow">Visit or contact us</p>
-          <h2>Find the right support</h2>
-          <p class="contact-card-intro">Please contact us before visiting so we can answer your questions and arrange an appointment where needed.</p>
-
-          <address>
-            <strong>Sue's House</strong><br>
-            10 Dawlish Drive<br>
-            Ilford<br>
-            IG3 9ED
-          </address>
-          
-          <p class="contact-opening-note">
-            <i class="bi bi-info-circle me-2" aria-hidden="true"></i>Usually open Tuesday to Thursday. Please phone before visiting Sue's House unless you have a pre-booked appointment.
-          </p>
-
-          <!-- Wrapped contact rows in a flex column layout to keep everything securely inside the container -->
-          <div class="d-flex flex-column gap-4 mt-4">
-            
-            <!-- Telephone Row -->
-            <div class="contact-detail d-flex align-items-start gap-3">
-              <span class="contact-detail-icon" aria-hidden="true">
-                <i class="bi bi-telephone"></i>
-              </span>
-              <div class="d-flex flex-column">
-                <span class="contact-detail-label text-uppercase small text-muted">Telephone</span>
-                <a href="tel:02085970024" class="contact-phone-link fw-bold text-dark text-decoration-none fs-5">020 8597 0024</a>
-              </div>
-            </div>
-
-            <!-- Email Row -->
-            <div class="contact-detail d-flex align-items-start gap-3">
-              <span class="contact-detail-icon" aria-hidden="true">
-                <i class="bi bi-envelope"></i> <!-- Added an email envelope icon to match your design system -->
-              </span>
-              <div class="d-flex flex-column">
-                <span class="contact-detail-label contact-email-label text-uppercase small text-muted">Email</span>
-                <a href="mailto:info@sueshouse-ilford.org.uk" class="contact-email-link">info@sueshouse-ilford.org.uk</a>
-              </div>
-            </div>
-
-          </div>
-
-        </article>
-      </div>
-
-          <!-- Map <i class="bi bi-geo-alt-fill me-2" aria-hidden="true" style="font-size: 2rem; color: red;"></-->
-          <div class="col-lg-7">
-            <article class="contact-card contact-map-card">
-              <div class="contact-map-heading">
-                <div>
-                  <p class="contact-card-eyebrow">Find us</p>
-                  <h2>Where to find Sue's House</h2>
+      <section class="contact-content">
+        <div class="container">
+          <div class="row g-4 g-lg-5 align-items-stretch">
+            <!-- Contact details -->
+            <div class="col-lg-5">
+              <article class="contact-card contact-details">
+                <div class="card-icon" aria-hidden="true">
+                  <i class="bi bi-house-heart"></i>
                 </div>
-                <i class="bi bi-geo-alt" aria-hidden="true"></i>
-              </div>
-              <div class="contact-directions-action">
-                <a href="https://www.google.com/maps/dir/?api=1&destination=10%20Dawlish%20Drive%2C%20Ilford%2C%20IG3%209ED"
-                  target="_blank" rel="noopener noreferrer" class="btn btn-primary contact-directions-btn">
-                  <i class="bi bi-sign-turn-right me-2" aria-hidden="true"></i>
-                  Get directions
-                </a>
-
-                <p class="contact-directions-note">
-                  Opens Google Maps with driving and public transport directions.
+                <p class="contact-card-eyebrow">Visit or contact us</p>
+                <h2>Find the right support</h2>
+                <p class="contact-card-intro">
+                  Please contact us before visiting so we can answer your
+                  questions and arrange an appointment where needed.
                 </p>
-              </div>
-              <div>
-                <p class="contact-address-line"><i class="bi bi-geo-alt-fill me-2" aria-hidden="true"></i>10 Dawlish
-                  Drive, Ilford, IG3 9ED</p>
-              </div>
-              <div class="contact-map-frame">
-                <img src="images/shmap.jpg"
-                  alt="Map showing the location of Sue's House at 10 Dawlish Drive, Ilford, IG3 9ED">
-              </div>
 
-              <div class="contact-map-footer">
-                <a href="https://www.google.com/maps/dir/?api=1&destination=10%20Dawlish%20Drive%2C%20Ilford%2C%20IG3%209ED"
-                  target="_blank" rel="noopener noreferrer">
-                  Open directions in Google Maps
-                  <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i>
-                </a>
-              </div>
-            </article>
+                <address>
+                  <strong>Sue's House</strong><br >
+                  10 Dawlish Drive<br >
+                  Ilford<br >
+                  IG3 9ED
+                </address>
+
+                <p class="contact-opening-note">
+                  <i class="bi bi-info-circle me-2" aria-hidden="true"></i
+                  >Usually open Tuesday to Thursday. Please phone before
+                  visiting Sue's House unless you have a pre-booked appointment.
+                </p>
+
+                <!-- Wrapped contact rows in a flex column layout to keep everything securely inside the container -->
+                <div class="d-flex flex-column gap-4 mt-4">
+                  <!-- Telephone Row -->
+                  <div class="contact-detail d-flex align-items-start gap-3">
+                    <span class="contact-detail-icon" aria-hidden="true">
+                      <i class="bi bi-telephone"></i>
+                    </span>
+                    <div class="d-flex flex-column">
+                      <span
+                        class="contact-detail-label text-uppercase small text-muted"
+                        >Telephone</span
+                      >
+                      <a
+                        href="tel:02085970024"
+                        class="contact-phone-link fw-bold text-dark text-decoration-none fs-5"
+                        >020&nbsp;8597&nbsp;0024</a
+                      >
+                    </div>
+                  </div>
+
+                  <!-- Email Row -->
+                  <div class="contact-detail d-flex align-items-start gap-3">
+                    <span class="contact-detail-icon" aria-hidden="true">
+                      <i class="bi bi-envelope"></i>
+                      <!-- Added an email envelope icon to match your design system -->
+                    </span>
+                    <div class="d-flex flex-column">
+                      <span
+                        class="contact-detail-label contact-email-label text-uppercase small text-muted"
+                        >Email</span
+                      >
+                      <a
+                        href="mailto:info@sueshouse-ilford.org.uk"
+                        class="contact-email-link"
+                        >info@sueshouse-ilford.org.uk</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Map -->
+            <div class="col-lg-7">
+              <article class="contact-card contact-map-card">
+                <div class="contact-map-heading">
+                  <div>
+                    <p class="contact-card-eyebrow">Find us</p>
+                    <h2>Where to find Sue's House</h2>
+                  </div>
+                  <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                </div>
+                <div class="contact-directions-action">
+                  <a
+                    href="https://www.google.com/maps/dir/?api=1&amp;destination=10%20Dawlish%20Drive%2C%20Ilford%2C%20IG3%209ED"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-primary contact-directions-btn"
+                  >
+                    <i
+                      class="bi bi-sign-turn-right me-2"
+                      aria-hidden="true"
+                    ></i>
+                    Get directions
+                  </a>
+
+                  <p class="contact-directions-note">
+                    Opens Google Maps with driving and public transport
+                    directions.
+                  </p>
+                </div>
+                <div>
+                  <p class="contact-address-line">
+                    <i class="bi bi-geo-alt-fill me-2" aria-hidden="true"></i>10
+                    Dawlish Drive, Ilford, IG3 9ED
+                  </p>
+                </div>
+                <div class="contact-map-frame">
+                  <img
+                    src="images/shmap.jpg"
+                    alt="Map showing the location of Sue's House at 10 Dawlish Drive, Ilford, IG3 9ED"
+                  >
+                </div>
+
+                <div class="contact-map-footer">
+                  <a
+                    href="https://www.google.com/maps/dir/?api=1&amp;destination=10%20Dawlish%20Drive%2C%20Ilford%2C%20IG3%209ED"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Open directions in Google Maps
+                    <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </article>
+            </div>
           </div>
-
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-
-  </main>
-
-  <div id="footer-placeholder"></div>
-  <script>
-    fetch("footer.html")
-      .then(response => response.text())
-      .then(data => {
-        document.getElementById("footer-placeholder").innerHTML = data;
-      });
-  </script>
-
-</body>
-
+    <div id="footer-placeholder"></div>
+    <script>
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        });
+    </script>
+  </body>
 </html>

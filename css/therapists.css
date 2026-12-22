@@ -153,7 +153,8 @@
   font-weight: 700;
 }
 
-.therapist-profile-content > p:not(.therapists-kicker):not(.therapist-credentials) {
+.therapist-profile-content
+  > p:not(.therapists-kicker):not(.therapist-credentials) {
   color: #46534b;
   font-size: 1rem;
   text-align: left;

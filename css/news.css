@@ -1,3 +1,8 @@
+.mailchimp-bot-protection {
+  position: absolute;
+  left: -5000px;
+}
+
 .news-page {
   max-width: 1120px;
   color: var(--color-charcoal);

@@ -26,7 +26,8 @@ if (modalElement) {
       const name = nameInput ? nameInput.value : "";
       const menuChoice = roleSelect ? roleSelect.value : "";
 
-      const formUrl = "https://docs.google.com/forms/d/e/1FAIpQLScWYxeyTjufh9Tgf7jZGTDYlFA9m7xMcqgkTWkheNDPSYxolg/formResponse";
+      const formUrl =
+        "https://docs.google.com/forms/d/e/1FAIpQLScWYxeyTjufh9Tgf7jZGTDYlFA9m7xMcqgkTWkheNDPSYxolg/formResponse";
 
       const formData = new FormData();
 

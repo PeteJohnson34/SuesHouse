@@ -1,153 +1,199 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <title>Our Volunteers | Sue's House</title>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Our Volunteers | Sue's House</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    >
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    >
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <script defer src="js/navbar.js"></script>
+    <link rel="stylesheet" href="css/master.css" >
+    <link rel="stylesheet" href="css/volunteers.css" >
+  </head>
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script defer src="js/navbar.js"></script>
-  <link rel="stylesheet" href="css/master.css">
-  <link rel="stylesheet" href="css/volunteers.css">
-</head>
+  <body class="d-flex flex-column min-vh-100">
+    <div id="nav-placeholder"></div>
 
-<body class="d-flex flex-column min-vh-100">
-
-  <div id="nav-placeholder"></div>
-
-
-
-
-  <main class="container page-content volunteers-page py-5 flex-grow-1">
-    <section class="volunteers-hero">
-      <div class="volunteers-hero-copy">
-        <p class="volunteers-kicker">Our people</p>
-        <h1>Volunteers make Sue's House possible</h1>
-        <p>Our volunteer team brings practical experience, compassion and a shared commitment to supporting people
-          affected by cancer.</p>
-        <div class="volunteers-hero-actions">
-          <a href="contact.html" class="volunteer-button">Ask about volunteering <i class="bi bi-arrow-right"
-              aria-hidden="true"></i></a>
-          <a href="donate.html" class="volunteers-secondary-link">Support our work</a>
-        </div>
-      </div>
-      <div class="volunteers-hero-panel">
-        <i class="bi bi-people" aria-hidden="true"></i>
-        <strong>Community-led care</strong>
-        <span>Free support delivered with warmth and respect.</span>
-      </div>
-    </section>
-
-    <section class="volunteers-intro volunteers-intro-panel">
-      <p class="volunteers-kicker">Why volunteer?</p>
-      <h2>A meaningful role in a trusted local charity</h2>
-      <p>Sue's House provides free counselling, complementary therapies and emotional support for people affected by
-        cancer. Volunteers help create the welcoming, dependable environment that makes this support possible.</p>
-    </section>
-
-    <section class="volunteers-team" aria-labelledby="team-heading">
-      <div class="section-heading volunteers-section-heading">
-        <div>
-          <span>Meet the team</span>
-          <h2 id="team-heading">People behind the service</h2>
-        </div>
-        <p>Discover the experience and dedication within our volunteer community.</p>
-      </div>
-
-      <div id="volFade" class="carousel slide carousel-fade volunteers-carousel" data-bs-ride="carousel"
-        data-bs-interval="5000">
-        <div class="carousel-inner">
-          <div class="carousel-item active">
-            <article class="volunteer-profile">
-              <div class="volunteer-profile-image">
-                <img src="images/pic6.jpg" alt="Cheryl Sinnott">
-              </div>
-              <div class="volunteer-profile-content">
-                <p class="volunteers-kicker">Volunteer team</p>
-                <h2>Cheryl Sinnott</h2>
-                <p>Cheryl is part of the dedicated team helping Sue's House provide a warm and welcoming service to the
-                  local community.</p>
-              </div>
-            </article>
-          </div>
-
-          <div class="carousel-item">
-            <article class="volunteer-profile">
-              <div class="volunteer-profile-image">
-                <img src="images/suhaila.jpg" alt="Suhaila Tauheed">
-              </div>
-              <div class="volunteer-profile-content">
-                <p class="volunteers-kicker">Counsellor</p>
-                <h2>Suhaila Tauheed <span>MBACP, FHCP</span></h2>
-                <p>Suhaila qualified in Counselling and Humanistic Psychology in 1999 and brings extensive experience
-                  supporting people through mental health, bereavement, anxiety and other life challenges.</p>
-              </div>
-            </article>
-          </div>
-
-          <div class="carousel-item">
-            <article class="volunteer-profile">
-              <div class="volunteer-profile-image">
-                <img src="images/acupuncture1.jpg" alt="Daniella Matal providing acupuncture therapy">
-              </div>
-              <div class="volunteer-profile-content">
-                <p class="volunteers-kicker">Volunteer and therapist</p>
-                <h2>Daniella Matal</h2>
-                <p>Daniella has a long-standing connection with Sue's House and brings experience from hands-on
-                  voluntary and community work, as well as administration and management.</p>
-              </div>
-            </article>
-          </div>
-
-          <div class="carousel-item">
-            <article class="volunteer-profile">
-              <div class="volunteer-profile-image">
-                <img src="images/aqida.png" alt="Aqida Abbasi JP">
-              </div>
-              <div class="volunteer-profile-content">
-                <p class="volunteers-kicker">Volunteer</p>
-                <h2>Aqida Abbasi JP</h2>
-                <p>Aqida is a retired NHS nurse practitioner with 46 years of service and brings broad community
-                  experience, including work with local charities and education.</p>
-              </div>
-            </article>
+    <main class="container page-content volunteers-page py-5 flex-grow-1">
+      <section class="volunteers-hero">
+        <div class="volunteers-hero-copy">
+          <p class="volunteers-kicker">Our people</p>
+          <h1>Volunteers make Sue's House possible</h1>
+          <p>
+            Our volunteer team brings practical experience, compassion and a
+            shared commitment to supporting people affected by cancer.
+          </p>
+          <div class="volunteers-hero-actions">
+            <a href="contact.html" class="volunteer-button"
+              >Ask about volunteering
+              <i class="bi bi-arrow-right" aria-hidden="true"></i
+            ></a>
+            <a href="donate.html" class="volunteers-secondary-link"
+              >Support our work</a
+            >
           </div>
         </div>
-        <button class="carousel-control-prev" type="button" data-bs-target="#volFade" data-bs-slide="prev">
-          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Previous</span>
-        </button>
-        <button class="carousel-control-next" type="button" data-bs-target="#volFade" data-bs-slide="next">
-          <span class="carousel-control-next-icon" aria-hidden="true"></span>
-          <span class="visually-hidden">Next</span>
-        </button>
-      </div>
-    </section>
+        <div class="volunteers-hero-panel">
+          <i class="bi bi-people" aria-hidden="true"></i>
+          <strong>Community-led care</strong>
+          <span>Free support delivered with warmth and respect.</span>
+        </div>
+      </section>
 
-    <section class="volunteer-cta volunteers-final-cta">
-      <i class="bi bi-chat-heart cta-icon" aria-hidden="true"></i>
-      <h2>Could you make a difference?</h2>
-      <p>Whether you can offer regular time, specialist skills or a helping hand at events, we would be pleased to hear
-        from you.</p>
-      <a href="contact.html" class="volunteer-button">Start a conversation <i class="bi bi-arrow-right"
-          aria-hidden="true"></i></a>
-    </section>
+      <section class="volunteers-intro volunteers-intro-panel">
+        <p class="volunteers-kicker">Why volunteer?</p>
+        <h2>A meaningful role in a trusted local charity</h2>
+        <p>
+          Sue's House provides free counselling, complementary therapies and
+          emotional support for people affected by cancer. Volunteers help
+          create the welcoming, dependable environment that makes this support
+          possible.
+        </p>
+      </section>
 
-  </main>
+      <section class="volunteers-team" aria-labelledby="team-heading">
+        <div class="section-heading volunteers-section-heading">
+          <div>
+            <span>Meet the team</span>
+            <h2 id="team-heading">People behind the service</h2>
+          </div>
+          <p>
+            Discover the experience and dedication within our volunteer
+            community.
+          </p>
+        </div>
 
-  <div id="footer-placeholder"></div>
-  <script>
-    fetch("footer.html")
-      .then(response => response.text())
-      .then(data => {
-        document.getElementById("footer-placeholder").innerHTML = data;
-      });
-  </script>
+        <div
+          id="volFade"
+          class="carousel slide carousel-fade volunteers-carousel"
+          data-bs-ride="carousel"
+          data-bs-interval="5000"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <article class="volunteer-profile">
+                <div class="volunteer-profile-image">
+                  <img src="images/pic6.jpg" alt="Cheryl Sinnott" >
+                </div>
+                <div class="volunteer-profile-content">
+                  <p class="volunteers-kicker">Volunteer team</p>
+                  <h2>Cheryl Sinnott</h2>
+                  <p>
+                    Cheryl is part of the dedicated team helping Sue's House
+                    provide a warm and welcoming service to the local community.
+                  </p>
+                </div>
+              </article>
+            </div>
 
+            <div class="carousel-item">
+              <article class="volunteer-profile">
+                <div class="volunteer-profile-image">
+                  <img src="images/suhaila.jpg" alt="Suhaila Tauheed" >
+                </div>
+                <div class="volunteer-profile-content">
+                  <p class="volunteers-kicker">Counsellor</p>
+                  <h2>Suhaila Tauheed <span>MBACP, FHCP</span></h2>
+                  <p>
+                    Suhaila qualified in Counselling and Humanistic Psychology
+                    in 1999 and brings extensive experience supporting people
+                    through mental health, bereavement, anxiety and other life
+                    challenges.
+                  </p>
+                </div>
+              </article>
+            </div>
 
-</body>
+            <div class="carousel-item">
+              <article class="volunteer-profile">
+                <div class="volunteer-profile-image">
+                  <img
+                    src="images/acupuncture1.jpg"
+                    alt="Daniella Matal providing acupuncture therapy"
+                  >
+                </div>
+                <div class="volunteer-profile-content">
+                  <p class="volunteers-kicker">Volunteer and therapist</p>
+                  <h2>Daniella Matal</h2>
+                  <p>
+                    Daniella has a long-standing connection with Sue's House and
+                    brings experience from hands-on voluntary and community
+                    work, as well as administration and management.
+                  </p>
+                </div>
+              </article>
+            </div>
 
+            <div class="carousel-item">
+              <article class="volunteer-profile">
+                <div class="volunteer-profile-image">
+                  <img src="images/aqida.png" alt="Aqida Abbasi JP" >
+                </div>
+                <div class="volunteer-profile-content">
+                  <p class="volunteers-kicker">Volunteer</p>
+                  <h2>Aqida Abbasi JP</h2>
+                  <p>
+                    Aqida is a retired NHS nurse practitioner with 46 years of
+                    service and brings broad community experience, including
+                    work with local charities and education.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#volFade"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#volFade"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="volunteer-cta volunteers-final-cta">
+        <i class="bi bi-chat-heart cta-icon" aria-hidden="true"></i>
+        <h2>Could you make a difference?</h2>
+        <p>
+          Whether you can offer regular time, specialist skills or a helping
+          hand at events, we would be pleased to hear from you.
+        </p>
+        <a href="contact.html" class="volunteer-button"
+          >Start a conversation
+          <i class="bi bi-arrow-right" aria-hidden="true"></i
+        ></a>
+      </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+    <script>
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-placeholder").innerHTML = data;
+        });
+    </script>
+  </body>
 </html>
