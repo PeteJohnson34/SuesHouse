@@ -59,7 +59,7 @@
 .therapists-hero > div:first-child > p:not(.therapists-kicker) {
   max-width: 650px;
   margin-bottom: 1.5rem;
-  color: #46534b;
+  color: #53655b;
   font-size: 1.1rem;
   text-align: left;
 }
@@ -155,7 +155,7 @@
 
 .therapist-profile-content
   > p:not(.therapists-kicker):not(.therapist-credentials) {
-  color: #46534b;
+  color: #53655b;
   font-size: 1rem;
   text-align: left;
 }
@@ -219,7 +219,7 @@
 
 .therapist-service-item p {
   margin: 0;
-  color: #46534b;
+  color: #53655b;
   font-size: 0.95rem;
   text-align: left;
 }

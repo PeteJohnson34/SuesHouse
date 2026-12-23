@@ -1,4 +1,4 @@
-*,
+﻿*,
 *::before,
 *::after {
   box-sizing: border-box;
@@ -734,12 +734,12 @@ img {
   --color-sage: #557a68;
   --color-sage-soft: #a9c3b5;
   --color-mint: #d9ead3;
-  --color-ivory: #faf7f0;
+  --color-ivory: #ffffff;
   --color-terracotta: #c9826b;
   --color-gold: #e8d8a8;
   --color-charcoal: #303936;
   --color-cream: #fff8df;
-  --color-warm-white: #f8f9fa;
+  --color-warm-white: #ffffff;
   --color-muted-brown: #6d3623;
   --color-warning: #ffc107;
   --color-danger: #ad0837;
@@ -806,7 +806,7 @@ p {
 }
 
 .award-box {
-  background: #f8f9fa;
+  background: #ffffff;
 }
 
 .award-logo {
@@ -953,16 +953,16 @@ body {
   width: 100%;
   max-width: 1000px;
   margin: 0 auto 11px;
-  background-color: #faf7f0; /* move background here */
+  background-color: #ffffff; /* move background here */
   border-radius: 10px; /* move radius here */
   overflow: hidden; /* clip everything */
   box-shadow: 10px 10px #557a68;
 }
 .review-card {
-  background-color: #faf7f0;
+  background-color: #ffffff;
 }
 .team-card {
-  background-color: #faf7f0;
+  background-color: #ffffff;
 }
 
 /* ---------- Footer compatibility ---------- */
@@ -1303,7 +1303,7 @@ figcaption {
 
 .footer-award-column p {
   margin: 0.75rem 0 0;
-  color: #d8e2dc;
+  color: #dbe6e2;
   font-size: 0.85rem;
   line-height: 1.45;
   text-align: left;
@@ -1349,7 +1349,7 @@ figcaption {
 
 .footer-brand > p:not(.footer-eyebrow),
 .footer-contact p {
-  color: #d8e2dc;
+  color: #dbe6e2;
   font-size: 0.95rem;
   text-align: left;
 }
@@ -1363,7 +1363,7 @@ figcaption {
 .footer-links a {
   display: inline-block;
   padding: 0.25rem 0;
-  color: #d8e2dc;
+  color: #dbe6e2;
   text-decoration: none;
   transition:
     color 0.2s ease,
@@ -1439,7 +1439,7 @@ figcaption {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  color: #d8e2dc;
+  color: #dbe6e2;
   font-size: 0.9rem;
   font-weight: 700;
   text-decoration: none;
@@ -1625,12 +1625,12 @@ figcaption {
 
 .contact-page {
   background: var(--color-mint);
-  color: #27332e;
+  color: #303936;
 }
 
 .contact-hero {
   padding: 4.5rem 0 4rem;
-  background: linear-gradient(180deg, #eef4ef 0%, #f7f8f6 100%);
+  background: linear-gradient(180deg, #f1f6f3 0%, #f7f8f6 100%);
   border-bottom: 1px solid rgba(39, 51, 46, 0.08);
 }
 
@@ -1643,7 +1643,7 @@ figcaption {
 .contact-eyebrow,
 .contact-card-eyebrow {
   margin: 0 0 0.55rem;
-  color: #527461;
+  color: #557a68;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -1667,7 +1667,7 @@ figcaption {
 .hero-intro {
   max-width: 620px;
   margin: 0.75rem auto 0;
-  color: #5d6863;
+  color: #53655b;
   font-size: 1.05rem;
   line-height: 1.7;
 }
@@ -1694,8 +1694,8 @@ figcaption {
   height: 3.25rem;
   margin-bottom: 1.5rem;
   border-radius: 50%;
-  background: #edf4ef;
-  color: #527461;
+  background: #f1f6f3;
+  color: #557a68;
   font-size: 1.45rem;
 }
 
@@ -1707,14 +1707,14 @@ figcaption {
 
 .contact-details address {
   margin: 0;
-  color: #4f5b55;
+  color: #53655b;
   font-size: 1.08rem;
   line-height: 1.8;
   font-style: normal;
 }
 
 .contact-details address strong {
-  color: #27332e;
+  color: #303936;
   font-size: 1.15rem;
 }
 
@@ -1762,8 +1762,8 @@ figcaption {
   width: 2.7rem;
   height: 2.7rem;
   border-radius: 50%;
-  background: #f1f5f2;
-  color: #527461;
+  background: #f1f6f3;
+  color: #557a68;
 }
 
 .contact-detail-label {
@@ -1777,7 +1777,7 @@ figcaption {
 }
 
 .contact-phone-link {
-  color: #27332e;
+  color: #303936;
   font-size: 1.25rem;
   font-weight: 700;
   text-decoration: none;
@@ -1785,7 +1785,7 @@ figcaption {
 
 .contact-phone-link:hover,
 .contact-phone-link:focus {
-  color: #527461;
+  color: #557a68;
   text-decoration: underline;
 }
 
@@ -1832,14 +1832,14 @@ figcaption {
 
 .contact-map-heading > i {
   flex: 0 0 auto;
-  color: #527461;
+  color: #557a68;
   font-size: 1.6rem;
 }
 
 .contact-map-frame {
   overflow: hidden;
   border-radius: 12px;
-  background: #e9eeeb;
+  background: #dbe6e2;
 }
 
 .contact-map-frame img {
@@ -1855,12 +1855,12 @@ figcaption {
   align-items: center;
   gap: 1rem;
   padding: 1rem 0.25rem 0;
-  color: #5d6863;
+  color: #53655b;
   font-size: 0.9rem;
 }
 
 .contact-map-footer a {
-  color: #527461;
+  color: #557a68;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
@@ -1885,7 +1885,7 @@ figcaption {
   max-width: 900px;
   margin: 0 auto;
   padding: 1.75rem 2rem;
-  background: #edf4ef;
+  background: #f1f6f3;
   border: 1px solid rgba(82, 116, 97, 0.14);
   border-radius: 16px;
 }
@@ -1904,7 +1904,7 @@ figcaption {
 
 .contact-reassurance-box p {
   margin: 0;
-  color: #5d6863;
+  color: #53655b;
   line-height: 1.7;
 }
 
@@ -1999,12 +1999,12 @@ figcaption {
 
 .contact-page {
   background: var(--color-mint);
-  color: #27332e;
+  color: #303936;
 }
 
 .contact-hero {
   padding: 4.5rem 0 4rem;
-  background: linear-gradient(180deg, #eef4ef 0%, #f7f8f6 100%);
+  background: linear-gradient(180deg, #f1f6f3 0%, #f7f8f6 100%);
   border-bottom: 1px solid rgba(39, 51, 46, 0.08);
 }
 
@@ -2017,7 +2017,7 @@ figcaption {
 .contact-eyebrow,
 .contact-card-eyebrow {
   margin: 0 0 0.55rem;
-  color: #527461;
+  color: #557a68;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -2050,7 +2050,7 @@ figcaption {
 .hero-intro {
   max-width: 620px;
   margin: 0.75rem auto 0;
-  color: #5d6863;
+  color: #53655b;
   font-size: 1.05rem;
   line-height: 1.7;
 }
@@ -2077,8 +2077,8 @@ figcaption {
   height: 3.25rem;
   margin-bottom: 1.5rem;
   border-radius: 50%;
-  background: #edf4ef;
-  color: #527461;
+  background: #f1f6f3;
+  color: #557a68;
   font-size: 1.45rem;
 }
 
@@ -2090,14 +2090,14 @@ figcaption {
 
 .contact-details address {
   margin: 0;
-  color: #4f5b55;
+  color: #53655b;
   font-size: 1.08rem;
   line-height: 1.8;
   font-style: normal;
 }
 
 .contact-details address strong {
-  color: #27332e;
+  color: #303936;
   font-size: 1.15rem;
 }
 
@@ -2145,8 +2145,8 @@ figcaption {
   width: 2.7rem;
   height: 2.7rem;
   border-radius: 50%;
-  background: #f1f5f2;
-  color: #527461;
+  background: #f1f6f3;
+  color: #557a68;
 }
 
 .contact-detail-label {
@@ -2160,7 +2160,7 @@ figcaption {
 }
 
 .contact-phone-link {
-  color: #27332e;
+  color: #303936;
   font-size: 1.25rem;
   font-weight: 700;
   text-decoration: none;
@@ -2168,7 +2168,7 @@ figcaption {
 
 .contact-phone-link:hover,
 .contact-phone-link:focus {
-  color: #527461;
+  color: #557a68;
   text-decoration: underline;
 }
 
@@ -2215,14 +2215,14 @@ figcaption {
 
 .contact-map-heading > i {
   flex: 0 0 auto;
-  color: #527461;
+  color: #557a68;
   font-size: 1.6rem;
 }
 
 .contact-map-frame {
   overflow: hidden;
   border-radius: 12px;
-  background: #e9eeeb;
+  background: #dbe6e2;
 }
 
 .contact-map-frame img {
@@ -2238,12 +2238,12 @@ figcaption {
   align-items: center;
   gap: 1rem;
   padding: 1rem 0.25rem 0;
-  color: #5d6863;
+  color: #53655b;
   font-size: 0.9rem;
 }
 
 .contact-map-footer a {
-  color: #527461;
+  color: #557a68;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
@@ -2268,7 +2268,7 @@ figcaption {
   max-width: 900px;
   margin: 0 auto;
   padding: 1.75rem 2rem;
-  background: #edf4ef;
+  background: #f1f6f3;
   border: 1px solid rgba(82, 116, 97, 0.14);
   border-radius: 16px;
 }
@@ -2287,7 +2287,7 @@ figcaption {
 
 .contact-reassurance-box p {
   margin: 0;
-  color: #5d6863;
+  color: #53655b;
   line-height: 1.7;
 }
 

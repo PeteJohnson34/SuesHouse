@@ -35,7 +35,7 @@
 .volunteers-hero-copy > p:not(.volunteers-kicker) {
   max-width: 650px;
   margin-bottom: 1.5rem;
-  color: #46534b;
+  color: #53655b;
   font-size: 1.1rem;
   text-align: left;
 }
@@ -98,7 +98,7 @@
 
 .volunteers-intro-panel p:last-child {
   margin-bottom: 0;
-  color: #46534b;
+  color: #53655b;
   font-size: 1.05rem;
   text-align: center;
 }
@@ -174,7 +174,7 @@
 .volunteer-profile-content > p:last-child {
   max-width: 600px;
   margin: 0;
-  color: #46534b;
+  color: #53655b;
   font-size: 1rem;
   text-align: left;
 }

@@ -1,5 +1,5 @@
 :root {
-  --therapy-ink: #253b3d;
+  --therapy-ink: #303936;
   --therapy-teal: #216b6c;
   --therapy-teal-dark: #174f51;
   --therapy-line: #dbe6e2;
@@ -22,7 +22,7 @@
   margin-bottom: 4rem;
   padding: clamp(2rem, 6vw, 4.5rem);
   overflow: hidden;
-  background: linear-gradient(112deg, #e4f0eb 0%, #f7faf7 72%);
+  background: linear-gradient(112deg, #e4f0eb 0%, #f1f6f3 72%);
   border-left: 7px solid var(--therapy-teal);
 }
 
@@ -91,7 +91,7 @@
 }
 .therapies-intro > p {
   margin: 0;
-  color: #536968;
+  color: #53655b;
   font-size: 1.05rem;
 }
 
@@ -145,7 +145,7 @@
 }
 .therapy-card p {
   margin-bottom: 1.25rem;
-  color: #536968;
+  color: #53655b;
   font-size: 0.98rem;
 }
 .therapy-card .availability {
@@ -180,7 +180,7 @@
   color: #c9dbd5;
 }
 .therapy-video .text-link {
-  color: #a9dfd0;
+  color: #9fd1c5;
 }
 .video-frame {
   aspect-ratio: 16 / 9;
