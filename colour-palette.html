@@ -1,0 +1,108 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workspace Colour Palette</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 1rem;
+      color: #303936;
+      font: 1rem/1.4 system-ui, sans-serif;
+    }
+    h1 { margin: 0 0 1rem; font-size: clamp(1.4rem, 3vw, 2rem); }
+    .palette {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: clamp(.35rem, 1vw, .8rem);
+      width: 100%;
+    }
+    .swatch {
+      display: flex;
+      min-width: 0;
+      min-height: clamp(5rem, 11vw, 9rem);
+      align-items: end;
+      padding: clamp(.35rem, 1vw, .75rem);
+      border: 1px solid rgb(48 57 54 / 18%);
+      border-radius: .35rem;
+    }
+    .label {
+      width: 100%;
+      padding: .3rem .4rem;
+      border-radius: .2rem;
+      background: rgb(255 255 255 / 88%);
+      color: #303936;
+      font-size: clamp(.65rem, 1.2vw, .9rem);
+      overflow-wrap: anywhere;
+    }
+    .label code { font: inherit; font-weight: 700; }
+    .name { display: block; font-size: .85em; }
+    @media (max-width: 560px) {
+      body { padding: .5rem; }
+      .palette { gap: .3rem; }
+      .swatch { min-height: 5.5rem; padding: .25rem; }
+      .label { padding: .2rem; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Workspace Colour Palette</h1>
+  <main class="palette" aria-label="45 workspace colours">
+    <div class="swatch" style="background:#000"><div class="label"><code>#000</code></div></div>
+    <div class="swatch" style="background:#000000"><div class="label"><code>#000000</code></div></div>
+    <div class="swatch" style="background:#212529"><div class="label"><code>#212529</code></div></div>
+    <div class="swatch" style="background:#303936"><div class="label"><code>#303936</code><span class="name">charcoal, ink</span></div></div>
+    <div class="swatch" style="background:#e7d9f7"><div class="label"><code>#e7d9f7</code></div></div>
+
+    <div class="swatch" style="background:#42595a"><div class="label"><code>#42595a</code></div></div>
+    <div class="swatch" style="background:#476061"><div class="label"><code>#476061</code></div></div>
+    <div class="swatch" style="background:#53655b"><div class="label"><code>#53655b</code></div></div>
+    <div class="swatch" style="background:#68776f"><div class="label"><code>#68776f</code></div></div>
+    <div class="swatch" style="background:#6a756f"><div class="label"><code>#6a756f</code></div></div>
+
+    <div class="swatch" style="background:#6c757d"><div class="label"><code>#6c757d</code></div></div>
+    <div class="swatch" style="background:#557a68"><div class="label"><code>#557a68</code><span class="name">sage</span></div></div>
+    <div class="swatch" style="background:#6b876d"><div class="label"><code>#6b876d</code></div></div>
+    <div class="swatch" style="background:#a9c3b5"><div class="label"><code>#a9c3b5</code><span class="name">soft sage</span></div></div>
+    <div class="swatch" style="background:#aebdb4"><div class="label"><code>#aebdb4</code></div></div>
+
+    <div class="swatch" style="background:#216b6c"><div class="label"><code>#216b6c</code><span class="name">teal</span></div></div>
+    <div class="swatch" style="background:#174f51"><div class="label"><code>#174f51</code><span class="name">dark teal</span></div></div>
+    <div class="swatch" style="background:#9fd1c5"><div class="label"><code>#9fd1c5</code></div></div>
+    <div class="swatch" style="background:#c9dbd5"><div class="label"><code>#c9dbd5</code></div></div>
+    <div class="swatch" style="background:#13292b"><div class="label"><code>#13292b</code></div></div>
+
+    <div class="swatch" style="background:#dbe6e2"><div class="label"><code>#dbe6e2</code><span class="name">line</span></div></div>
+    <div class="swatch" style="background:#f1f6f3"><div class="label"><code>#f1f6f3</code><span class="name">wash</span></div></div>
+    <div class="swatch" style="background:#e4eee8"><div class="label"><code>#e4eee8</code></div></div>
+    <div class="swatch" style="background:#e4f0eb"><div class="label"><code>#e4f0eb</code></div></div>
+    <div class="swatch" style="background:#d9ead3"><div class="label"><code>#d9ead3</code><span class="name">mint</span></div></div>
+
+    <div class="swatch" style="background:#dff4e3"><div class="label"><code>#dff4e3</code></div></div>
+    <div class="swatch" style="background:#f7f8f6"><div class="label"><code>#f7f8f6</code></div></div>
+    <div class="swatch" style="background:#ffffff"><div class="label"><code>#ffffff</code><span class="name">white, ivory, paper</span></div></div>
+    <div class="swatch" style="background:#fff"><div class="label"><code>#fff</code></div></div>
+    <div class="swatch" style="background:#faf7f0"><div class="label"><code>#faf7f0</code></div></div>
+
+    <div class="swatch" style="background:#fff8df"><div class="label"><code>#fff8df</code><span class="name">cream</span></div></div>
+    <div class="swatch" style="background:#fff9e7"><div class="label"><code>#fff9e7</code></div></div>
+    <div class="swatch" style="background:#fff7f2"><div class="label"><code>#fff7f2</code></div></div>
+    <div class="swatch" style="background:#e8d8a8"><div class="label"><code>#e8d8a8</code><span class="name">gold</span></div></div>
+    <div class="swatch" style="background:#f4d98b"><div class="label"><code>#f4d98b</code></div></div>
+
+    <div class="swatch" style="background:#ffc107"><div class="label"><code>#ffc107</code><span class="name">warning</span></div></div>
+    <div class="swatch" style="background:#c9826b"><div class="label"><code>#c9826b</code><span class="name">terracotta</span></div></div>
+    <div class="swatch" style="background:#6d3623"><div class="label"><code>#6d3623</code><span class="name">muted brown</span></div></div>
+    <div class="swatch" style="background:#ad0837"><div class="label"><code>#ad0837</code><span class="name">danger</span></div></div>
+    <div class="swatch" style="background:#8f062d"><div class="label"><code>#8f062d</code><span class="name">dark danger</span></div></div>
+
+    <div class="swatch" style="background:#e27107"><div class="label"><code>#e27107</code></div></div>
+    <div class="swatch" style="background:#0d6efd"><div class="label"><code>#0d6efd</code></div></div>
+    <div class="swatch" style="background:#86b7fe"><div class="label"><code>#86b7fe</code></div></div>
+    <div class="swatch" style="background:#ced4da"><div class="label"><code>#ced4da</code></div></div>
+    <div class="swatch" style="background:#dee2e6"><div class="label"><code>#dee2e6</code></div></div>
+  </main>
+</body>
+</html>

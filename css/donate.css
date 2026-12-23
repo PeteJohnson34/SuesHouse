@@ -81,7 +81,7 @@
   border: 1px solid var(--color-sage);
   border-radius: 6px;
   background: var(--color-sage);
-  color: #fff;
+  color: #ffffff;
   font-weight: 700;
   text-decoration: none;
 }
@@ -90,7 +90,7 @@
 .donation-action:focus-visible {
   background: #557a68;
   border-color: #557a68;
-  color: #fff;
+  color: #ffffff;
 }
 
 .donation-qr {

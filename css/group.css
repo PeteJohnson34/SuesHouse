@@ -56,13 +56,13 @@
 
 .group-btn-primary {
   background: var(--group-sage);
-  color: #fff;
+  color: #ffffff;
 }
 
 .group-btn-primary:hover,
 .group-btn-primary:focus-visible {
   background: #557a68;
-  color: #fff;
+  color: #ffffff;
 }
 
 .group-btn-secondary {
@@ -73,7 +73,7 @@
 .group-btn-secondary:hover,
 .group-btn-secondary:focus-visible {
   background: var(--group-sage);
-  color: #fff;
+  color: #ffffff;
 }
 
 .group-hero-panel {
@@ -103,7 +103,7 @@
   align-items: end;
   margin: 2rem 0;
   padding: 2rem;
-  background: #fff;
+  background: #ffffff;
 }
 
 .group-intro h2,
@@ -149,7 +149,7 @@
   bottom: 1rem;
   padding: 0.4rem 0.7rem;
   border-radius: 999px;
-  background: #fff;
+  background: #ffffff;
   color: var(--group-sage);
   font-size: 0.78rem;
   font-weight: 800;
@@ -185,7 +185,7 @@
   border: 1px solid var(--group-line);
   border-top: 4px solid var(--group-sage);
   border-radius: 12px;
-  background: #fff;
+  background: #ffffff;
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease;

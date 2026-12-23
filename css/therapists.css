@@ -72,7 +72,7 @@
   padding: 0.75rem 1rem;
   border-radius: 6px;
   background: var(--color-sage);
-  color: #fff;
+  color: #ffffff;
   font-weight: 700;
   text-decoration: none;
 }
@@ -82,7 +82,7 @@
 .therapists-cta-button:hover,
 .therapists-cta-button:focus-visible {
   background: var(--color-terracotta);
-  color: #fff;
+  color: #ffffff;
 }
 
 .therapists-hero-stat {
@@ -93,7 +93,7 @@
   padding: 1.5rem;
   background: var(--color-sage);
   border-radius: 10px;
-  color: #fff;
+  color: #ffffff;
 }
 
 .therapists-hero-stat i {
@@ -200,7 +200,7 @@
 
 .therapist-service-item {
   padding: 1.5rem;
-  background: #fff;
+  background: #ffffff;
   border: 1px solid rgba(85, 122, 104, 0.16);
   border-radius: 10px;
 }
@@ -236,7 +236,7 @@
 
 .therapists-cta h2 {
   margin-bottom: 0.5rem;
-  color: #fff;
+  color: #ffffff;
   font-weight: 700;
 }
 
@@ -259,7 +259,7 @@
 
 .therapists-cta-button:hover,
 .therapists-cta-button:focus-visible {
-  background: #fff;
+  background: #ffffff;
   color: var(--color-charcoal);
 }
 

@@ -88,7 +88,7 @@
 
 .about-button-primary {
   background: var(--color-sage);
-  color: #fff;
+  color: #ffffff;
 }
 
 .about-button-secondary {
@@ -149,7 +149,7 @@
 
 .about-next-steps h2 {
   margin-bottom: 0;
-  color: #fff;
+  color: #ffffff;
 }
 
 .about-next-links {
@@ -164,7 +164,7 @@
   gap: 1rem;
   padding: 0.55rem 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.35);
-  color: #fff;
+  color: #ffffff;
   font-weight: 700;
   text-decoration: none;
 }

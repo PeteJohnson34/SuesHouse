@@ -98,7 +98,7 @@
   padding: 0.8rem 1rem;
   border-radius: 999px;
   background: var(--color-sage);
-  color: #fff;
+  color: #ffffff;
   font-weight: 700;
   text-decoration: none;
   transition:
@@ -109,7 +109,7 @@
 .resource-link:hover,
 .resource-link:focus-visible {
   background: #557a68;
-  color: #fff;
+  color: #ffffff;
   transform: translateY(-1px);
   text-decoration: none;
 }

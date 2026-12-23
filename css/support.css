@@ -51,14 +51,14 @@
 .support-btn-primary {
   background: var(--color-sage);
   border: 1px solid var(--color-sage);
-  color: #fff;
+  color: #ffffff;
   box-shadow: 0 10px 18px rgba(85, 122, 104, 0.18);
 }
 
 .support-btn-primary:hover,
 .support-btn-primary:focus-visible {
   background: #557a68;
-  color: #fff;
+  color: #ffffff;
   transform: translateY(-1px);
 }
 
@@ -70,7 +70,7 @@
 
 .support-btn-secondary:hover,
 .support-btn-secondary:focus-visible {
-  background: #fff;
+  background: #ffffff;
   color: var(--color-sage);
   transform: translateY(-1px);
 }
@@ -239,14 +239,14 @@
 
 .detail-panel {
   background: linear-gradient(135deg, var(--color-sage), #6b876d);
-  color: #fff;
+  color: #ffffff;
 }
 
 .panel-eyebrow,
 .detail-panel h3,
 .detail-panel li,
 .detail-panel p {
-  color: #fff;
+  color: #ffffff;
 }
 
 .detail-panel h3 {
