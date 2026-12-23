@@ -271,12 +271,12 @@
 }
 
 @media (max-width: 767.98px) {
-  #carouselExampleIndicators .carousel-inner,
-  #carouselExampleIndicators .carousel-item {
+  #carouselIndicators .carousel-inner,
+  #carouselIndicators .carousel-item {
     height: 300px;
   }
 
-  #carouselExampleIndicators .carousel-item img {
+  #carouselIndicators .carousel-item img {
     height: 300px;
     width: auto !important;
     max-width: 100%;
