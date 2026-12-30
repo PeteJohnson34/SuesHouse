@@ -102,16 +102,8 @@ img {
   text-align: center !important;
 }
 
-.text-white {
-  color: #fff !important;
-}
-
 .fw-bold {
   font-weight: 700 !important;
-}
-
-.fs-1 {
-  font-size: 2.5rem !important;
 }
 
 .lead {
@@ -130,26 +122,6 @@ img {
   padding-bottom: 3rem !important;
 }
 
-.p-4 {
-  padding: 1.5rem !important;
-}
-
-.mb-3 {
-  margin-bottom: 1rem !important;
-}
-
-.mb-4 {
-  margin-bottom: 1.5rem !important;
-}
-
-.mt-2 {
-  margin-top: 0.5rem !important;
-}
-
-.mt-3 {
-  margin-top: 1rem !important;
-}
-
 .me-2 {
   margin-right: 0.5rem !important;
 }
@@ -160,14 +132,6 @@ img {
 
 .ms-2 {
   margin-left: 0.5rem !important;
-}
-
-.m-2 {
-  margin: 0.5rem !important;
-}
-
-.rounded {
-  border-radius: 0.375rem !important;
 }
 
 .shadow-sm {
@@ -329,41 +293,9 @@ img {
   color: #ffffff;
 }
 
-.btn-warning {
-  background: #ffc107;
-  border-color: #ffc107;
-  color: #212529;
-}
-
 .btn-primary:hover,
-.btn-secondary:hover,
-.btn-warning:hover {
+.btn-secondary:hover {
   filter: brightness(0.92);
-}
-
-.form-label {
-  display: inline-block;
-  margin-bottom: 0.5rem;
-}
-
-.form-control,
-.form-select {
-  display: block;
-  width: 100%;
-  min-height: 2.375rem;
-  padding: 0.375rem 0.75rem;
-  border: 1px solid #ced4da;
-  border-radius: 0.375rem;
-  background-color: #ffffff;
-  color: #212529;
-  line-height: 1.5;
-}
-
-.form-control:focus,
-.form-select:focus {
-  border-color: #86b7fe;
-  outline: 0;
-  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
 }
 
 .modal {
@@ -385,12 +317,6 @@ img {
   width: auto;
   margin: 0.5rem;
   pointer-events: none;
-}
-
-.modal-dialog-centered {
-  display: flex;
-  align-items: center;
-  min-height: calc(100% - 1rem);
 }
 
 .modal-content {
@@ -626,10 +552,6 @@ img {
     max-width: 500px;
     margin: 1.75rem auto;
   }
-
-  .modal-dialog-centered {
-    min-height: calc(100% - 3.5rem);
-  }
 }
 
 @media (min-width: 768px) {
@@ -637,30 +559,8 @@ img {
     max-width: 720px;
   }
 
-  .col-md-4 {
-    width: 33.333333%;
-  }
-
   .col-md-6 {
     width: 50%;
-  }
-
-  .navbar-expand-md {
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-  }
-
-  .navbar-expand-md .navbar-toggler {
-    display: none;
-  }
-
-  .navbar-expand-md .navbar-collapse {
-    display: flex !important;
-    flex-basis: auto;
-  }
-
-  .navbar-expand-md .navbar-nav {
-    flex-direction: row;
   }
 }
 
@@ -738,34 +638,15 @@ img {
   --color-terracotta: #c9826b;
   --color-gold: #f4d98b;
   --color-charcoal: #303936;
-  --color-cream: #fff8df;
-  --color-warm-white: #ffffff;
-  --color-muted-brown: #6d3623;
-  --color-warning: #ffc107;
-  --color-danger: #ad0837;
-  --color-danger-dark: #ad0837;
 }
 
 main {
   padding-top: 0;
 }
 
-.page-container {
-  width: 100%;
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 0 clamp(1rem, 3vw, 2rem);
-}
-
 .story-text {
   text-align: justify;
   text-justify: inter-word;
-}
-
-.clearfix::after {
-  content: "";
-  display: table;
-  clear: both;
 }
 
 h1 {
@@ -796,23 +677,6 @@ p {
   color: red !important;
 }
 
-.hero {
-  background: linear-gradient(135deg, #dff4e3, #e7d9f7);
-}
-
-.hero-logo {
-  width: 140px;
-  max-width: 40%;
-}
-
-.award-box {
-  background: #ffffff;
-}
-
-.award-logo {
-  max-width: 120px;
-}
-
 /* 15/09/2026 – Corrected body spacing for fixed navbar */
 body {
   margin: 0;
@@ -836,22 +700,6 @@ body {
 /* Mobile adjustments */
 
 @media (max-width: 767.98px) {
-  .hero {
-    padding: 2.5rem 1rem !important;
-  }
-
-  .hero h1 {
-    font-size: 1.8rem;
-  }
-
-  .feedback-box {
-    padding: 1.5rem !important;
-  }
-
-  .featured-event {
-    text-align: center;
-  }
-
   .footer {
     text-align: center;
   }
@@ -899,13 +747,6 @@ body {
   color: white;
   outline: 3px solid var(--color-sage);
   outline-offset: 2px;
-}
-
-/* 15/09/2026 – Mobile adjustments for dual logos */
-@media (max-width: 767px) {
-  .nav-logo-right {
-    height: 180px;
-  }
 }
 
 /* 15/09/2026 – Hover effect */
@@ -958,125 +799,18 @@ body {
   overflow: hidden; /* clip everything */
   box-shadow: 10px 10px #557a68;
 }
-.team-card {
-  background-color: #ffffff;
-}
-
 /* ---------- Footer compatibility ---------- */
 
 .footer {
   margin-top: 0;
 }
 
-/* ---------- Responsive ---------- */
-/* ----INTRO PAGE ---- */
-
-.intro-card {
-  background: none; /* remove background */
-  border-radius: 0; /* remove radius */
-  overflow: visible; /* not needed anymore */
-}
-.intro-imageright img,
-.intro-image-right img {
-  float: right;
-  width: 180px;
-  max-width: 40%;
-  height: auto;
-  margin: 0 0 10px 10px;
-  border-radius: 10px;
-}
-
-.intro-imagerleft img,
-.intro-image-left img {
-  float: right;
-  width: 180px;
-  max-width: 40%;
-  height: auto;
-  margin: 0 0 20px 20px;
-  border-radius: 10px;
-}
-.intro-card img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
-.intro-p {
-  color: #557a68;
-}
-/* Team images */
-.team-imageleft img,
-.team-image-left img {
-  float: left;
-  width: 180px;
-  max-width: 40%;
-  height: auto;
-  margin: 0 20px 20px 0;
-  border-radius: 10px;
-}
-
-.team-imageright img,
-.team-image-right img {
-  float: right;
-  width: 180px;
-  max-width: 40%;
-  height: auto;
-  margin: 0 0 20px 20px;
-  border-radius: 10px;
-}
-
-.team-profile {
-  display: flex;
-  gap: 25px;
-  align-items: flex-start;
-}
-
-.team-profile-image {
-  flex: 0 0 180px;
-}
-
-.team-profile-image img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 10px;
-}
-
-.team-profile-text {
-  flex: 1;
-}
-
-@media (max-width: 767px) {
-  .team-profile {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .team-profile-image {
-    flex: none;
-    width: 180px;
-    max-width: 100%;
-  }
-
-  .team-profile-text {
-    width: 100%;
-  }
-}
-
-.card-h1,
 .card-title {
   color: var(--color-sage);
 }
 
-.card-p,
 .card-text {
   color: var(--color-sage);
-}
-
-.card-h2,
-.card-subtitle {
-  color: #e27107;
-  font-size: large;
 }
 
 /* =========================================================
@@ -1114,61 +848,9 @@ body {
   max-width: 100%;
 }
 
-.profile-bg {
-  background-color: #d9ead3;
-}
-
-.profile-bg img,
-.team-card img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
-.charity-link:hover {
-  color: #557a68;
-  text-decoration: none;
-}
-
-.charity-link {
-  display: block;
-  margin-bottom: 60px;
-  color: #557a68;
-  text-decoration: none;
-  text-align: center;
-}
-
-.charity-link:last-child {
-  margin-bottom: 10px;
-}
-
-.charity-link img {
-  display: block;
-  margin: 0 auto 15px auto;
-  max-width: 100%;
-  height: auto;
-}
 figcaption {
   color: #303936;
   font-weight: bold;
-}
-
-.centered-figure {
-  text-align: center;
-  margin: 16px 0;
-}
-
-.pad15-imageleft,
-.pad15-imageright {
-  padding: 15px;
-}
-
-.pad15-imageleft {
-  float: left;
-}
-
-.pad15-imageright {
-  float: right;
 }
 
 /* =========================================================
@@ -1188,13 +870,6 @@ figcaption {
 .nav-link:hover {
   background: var(--color-sage) !important;
   color: var(--color-sage-soft) !important;
-}
-
-.hero-image img {
-  height: 100px;
-  width: auto;
-  object-fit: contain;
-  display: block;
 }
 
 .navbar-brand img {
@@ -1498,19 +1173,6 @@ figcaption {
 
 /* Tablets (≤1024px) */
 @media (max-width: 1024px) {
-  .trustee {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .trustee-image {
-    margin: 0 auto;
-  }
-
-  .trustee-text {
-    text-align: left;
-  }
-
   .nav-link {
     font-size: 0.95rem;
     margin-right: 6px;
@@ -1538,18 +1200,6 @@ figcaption {
   .container {
     padding-right: 1rem;
     padding-left: 1rem;
-  }
-
-  .trustee-image {
-    flex: 0 0 100%;
-    max-width: 100%;
-  }
-
-  .pad15-imageleft,
-  .pad15-imageright {
-    float: none;
-    display: block;
-    margin: 0 auto 20px auto;
   }
 
   .nav-link {
@@ -1872,43 +1522,6 @@ figcaption {
   text-decoration: underline;
 }
 
-/* ---------- Reassurance section ---------- */
-
-.contact-reassurance {
-  padding: 0 0 4.5rem;
-}
-
-.contact-reassurance-box {
-  display: flex;
-  align-items: center;
-  text-align: center;
-  gap: 1.25rem;
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 1.75rem 2rem;
-  background: #f1f6f3;
-  border: 1px solid rgba(82, 116, 97, 0.14);
-  border-radius: 16px;
-}
-
-.contact-reassurance-box i {
-  flex: 0 0 auto;
-  color: var(--color-sage);
-  font-size: 1.5rem;
-  margin-top: 0.15rem;
-}
-
-.contact-reassurance-box h2 {
-  margin: 0 0 0.5rem;
-  font-size: 1.25rem;
-}
-
-.contact-reassurance-box p {
-  margin: 0;
-  color: #53655b;
-  line-height: 1.7;
-}
-
 /* ---------- Accessibility ---------- */
 
 .contact-directions-btn:focus-visible,
@@ -1959,11 +1572,6 @@ figcaption {
     flex-direction: column;
   }
 
-  .contact-reassurance-box {
-    gap: 0.9rem;
-    padding: 1.5rem;
-  }
-
   .footer {
     text-align: center;
   }
@@ -1987,13 +1595,9 @@ figcaption {
     justify-content: center;
   }
 
-  .contact-reassurance-box {
-    gap: 0.9rem;
-    padding: 1.25rem;
-  }
 }
 
-/* ================ CONNTACTPAGE.CSS =============*/
+/* ================ CONTACT PAGE CSS ============== */
 /* =========================================================
    CONTACT PAGE
    ========================================================= */
@@ -2255,43 +1859,6 @@ figcaption {
   text-decoration: underline;
 }
 
-/* ---------- Reassurance section ---------- */
-
-.contact-reassurance {
-  padding: 0 0 4.5rem;
-}
-
-.contact-reassurance-box {
-  display: flex;
-  align-items: center;
-  text-align: center;
-  gap: 1.25rem;
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 1.75rem 2rem;
-  background: #f1f6f3;
-  border: 1px solid rgba(82, 116, 97, 0.14);
-  border-radius: 16px;
-}
-
-.contact-reassurance-box i {
-  flex: 0 0 auto;
-  color: var(--color-sage);
-  font-size: 1.5rem;
-  margin-top: 0.15rem;
-}
-
-.contact-reassurance-box h2 {
-  margin: 0 0 0.5rem;
-  font-size: 1.25rem;
-}
-
-.contact-reassurance-box p {
-  margin: 0;
-  color: #53655b;
-  line-height: 1.7;
-}
-
 /* ---------- Accessibility ---------- */
 
 .contact-directions-btn:focus-visible,
@@ -2342,11 +1909,6 @@ figcaption {
     flex-direction: column;
   }
 
-  .contact-reassurance-box {
-    gap: 0.9rem;
-    padding: 1.5rem;
-  }
-
   .footer {
     text-align: center;
   }
@@ -2370,10 +1932,6 @@ figcaption {
     justify-content: center;
   }
 
-  .contact-reassurance-box {
-    gap: 0.9rem;
-    padding: 1.25rem;
-  }
 }
 .charity-nav .nav-link {
   background-color: transparent;
