@@ -743,7 +743,7 @@ img {
   --color-muted-brown: #6d3623;
   --color-warning: #ffc107;
   --color-danger: #ad0837;
-  --color-danger-dark: #8f062d;
+  --color-danger-dark: #ad0837;
 }
 
 main {
@@ -1742,8 +1742,8 @@ figcaption {
 .contact-button:hover,
 .contact-button:focus,
 .contact-button:active {
-  background-color: #8f062d !important;
-  border-color: #8f062d !important;
+  background-color: #ad0837 !important;
+  border-color: #ad0837 !important;
   color: #ffffff !important;
 }
 
@@ -2125,8 +2125,8 @@ figcaption {
 .contact-button:hover,
 .contact-button:focus,
 .contact-button:active {
-  background-color: #8f062d !important;
-  border-color: #8f062d !important;
+  background-color: #ad0837 !important;
+  border-color: #ad0837 !important;
   color: #ffffff !important;
 }
 
