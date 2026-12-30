@@ -144,7 +144,7 @@
 .aloe-highlight > i {
   display: block;
   margin-bottom: 20px;
-  color: #e8d8a8;
+  color: #f4d98b;
   font-size: 2.5rem;
 }
 
@@ -164,7 +164,7 @@
   max-width: 850px;
   margin: 0 auto;
   padding: 40px 30px;
-  background: #e8d8a8;
+  background: #f4d98b;
   border-radius: 22px;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
 }
