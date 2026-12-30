@@ -21,7 +21,7 @@
   margin-bottom: 4rem;
   padding: clamp(2rem, 6vw, 4rem);
   overflow: hidden;
-  background: linear-gradient(112deg, #e4f0eb 0%, #f1f6f3 72%);
+  background: linear-gradient(112deg, #e4eee8 0%, #f1f6f3 72%);
   border-left: 7px solid var(--testimony-teal);
 }
 
