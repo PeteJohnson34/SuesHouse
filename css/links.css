@@ -113,3 +113,24 @@
   transform: translateY(-1px);
   text-decoration: none;
 }
+
+@media (max-width: 991.98px) {
+  .links-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .links-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .resource-body {
+    padding: 1.2rem 1.2rem 0.7rem;
+  }
+
+  .resource-link {
+    width: calc(100% - 2.4rem);
+    margin: 0 1.2rem 1.2rem;
+  }
+}

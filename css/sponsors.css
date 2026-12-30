@@ -127,3 +127,28 @@
   color: var(--color-sage);
   font-weight: 700;
 }
+
+@media (max-width: 767.98px) {
+  .sponsors-hero,
+  .sponsor-story,
+  .sponsor-signoff {
+    grid-template-columns: 1fr;
+  }
+
+  .sponsor-highlight {
+    min-height: 120px;
+  }
+
+  .signature-block {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .sponsors-hero,
+  .sponsor-story,
+  .sponsor-signoff {
+    gap: 1rem;
+    padding: 1.25rem;
+  }
+}
