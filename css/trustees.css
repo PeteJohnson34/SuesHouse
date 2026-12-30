@@ -28,27 +28,6 @@
   margin-bottom: 1.5rem;
 }
 
-.profile-image-wrap {
-  background: rgba(255, 255, 255, 0.8);
-  border: 1px solid rgba(85, 122, 104, 0.12);
-  border-radius: 22px;
-  padding: 0.8rem;
-  box-shadow: 0 12px 26px rgba(48, 57, 54, 0.05);
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.profile-image-wrap img {
-  display: block;
-  width: 100%;
-  max-width: 240px;
-  height: auto;
-  border-radius: 16px;
-  object-fit: cover;
-}
-
 .profile-card {
   background: rgba(255, 255, 255, 0.82);
   border: 1px solid rgba(85, 122, 104, 0.12);

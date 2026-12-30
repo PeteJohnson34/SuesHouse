@@ -958,9 +958,6 @@ body {
   overflow: hidden; /* clip everything */
   box-shadow: 10px 10px #557a68;
 }
-.review-card {
-  background-color: #ffffff;
-}
 .team-card {
   background-color: #ffffff;
 }
@@ -1605,7 +1602,7 @@ figcaption {
   }
 }
 
-*/
+
 /* 15/09/2026 – Centre menu stays centred */
 .charity-navbar .navbar-collapse {
   flex: 1 1 auto;
