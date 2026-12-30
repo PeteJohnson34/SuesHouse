@@ -415,7 +415,7 @@ img {
 
 .modal-header {
   justify-content: space-between;
-  border-bottom: 1px solid #dee2e6;
+  border-bottom: 1px solid #ced4da;
 }
 
 .modal-title {
@@ -431,7 +431,7 @@ img {
 .modal-footer {
   justify-content: flex-end;
   gap: 0.5rem;
-  border-top: 1px solid #dee2e6;
+  border-top: 1px solid #ced4da;
 }
 
 .modal-backdrop {
